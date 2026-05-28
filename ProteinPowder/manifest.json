@@ -1,0 +1,9 @@
+﻿{
+  "Name": "Protein Powder",
+  "Author": "David Moos",
+  "Version": "1.0.0",
+  "UniqueID": "david.proteinPowder",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  }
+}

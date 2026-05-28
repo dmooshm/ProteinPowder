@@ -1,0 +1,39 @@
+﻿{
+  "$schema": "https://smapi.io/content-patcher.json",
+  "Format": "2.0.0",
+  "Changes": [
+    {
+      "Action": "Load",
+      "Target": "david.proteinPowder/proteintexture",
+      "FromFile": "assets/proteintexture.png"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "david.proteinPowder_ProteinPowder": {
+          "Name": "david.proteinPowder_ProteinPowder",
+          "DisplayName": "Protein Powder",
+          "Description": "A healthy powder that makes you feel strong and fast.",
+          "Type": "Cooking",
+          "Category": -7,
+          "Price": 500,
+          "Texture": "david.proteinPowder/proteintexture",
+          "SpriteIndex": 0,
+          "Edibility": 50,
+          "Buffs": [
+            {
+              "BuffId": "david.proteinPowder.ProteinBuff",
+              "Duration": 120,
+              "ActorModifiers": {
+                "Speed": 2,
+                "AttackMultiplier": 5,
+                "Defense": 2
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
